@@ -18,7 +18,7 @@ führt der Browser kein Rendering auf dem Bildschirm aus, wenn er noch Ressource
 spricht hier vom Render-Blocking. Das bedeutet alle JavaScript-Dateien, die im _&lt;head&gt;_ referenziert sind,
 blockieren das Rendering.
 ***
-### [3. Einbindung von Stylesheet Dateien](wiki/)
+### [3. Einbindung von Stylesheet Dateien](wiki/3.-einzelne-Einbindung-von-Stylesheet-Dateien)
 
 Es wird grundsätzlich empfohlen CSS-Dateien im _&lt;head&gt;_ der HTML-Datei zu referenzieren. Eine grundsätzliche
 Empfehlung der Web Performance Optimierung ist es, dass einzelne Dateien zusammengefasst werden sollen, damit Requests
