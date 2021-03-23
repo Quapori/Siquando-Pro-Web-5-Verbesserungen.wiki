@@ -11,7 +11,7 @@ Web 5 nutzt die Version 2.2.4, diese Version
 hat <a href="https://snyk.io/test/npm/jquery/2.2.4" rel="noopener noreferrer">4 Schwachstellen</a> und sollte
 aktualisiert werden.
 ***
-### [2. Einbindung von Javascripten](wiki/)
+### [2. Einbindung von Javascripten](wiki/2.-Einbindung-von-Javascripten)
 
 Es wird grundsätzlich empfohlen JavaScript & JavaScript-Dateien am Ende der HTML-Datei zu referenzieren. Im Allgemeinen
 führt der Browser kein Rendering auf dem Bildschirm aus, wenn er noch Ressourcen aus dem _&lt;head&gt;_ lädt – man
