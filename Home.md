@@ -4,7 +4,7 @@ gefallen.
 > Alle Änderungen die hier beschrieben werden sind auf eigenes Risiko zu verwenden. Nach jeder Änderung muss Siquando diese erst einmal einlesen und selbst anwenden.
 > Dies kann erreicht werden wenn man im Menü auf Datei -> Webseiten-Eigenschaften die Häkchen bei Code optimieren deaktiviert/aktiviert.
 ***
-### 1. jQuery Version 2.2.4 mit 4 Schwachstellen
+### [1. jQuery Version 2.2.4 mit 4 Schwachstellen](wiki/1.-jQuery-Version-2.2.4-mit-4-Schwachstellen)
 
 jQuery bekommt nur noch selten Updates, aber wenn eins veröffentlicht wird, ist es normalerweise wichtig. Siquando Pro
 Web 5 nutzt die Version 2.2.4, diese Version
