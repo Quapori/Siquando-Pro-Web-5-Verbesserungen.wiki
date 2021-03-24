@@ -1,7 +1,10 @@
 Ich habe hier mal eine Liste mit Mängeln zusammen gestellt, welche ich persönlich gefunden habe und mir persönlich nicht
 gefallen.
 
-> Alle Änderungen die hier beschrieben werden sind auf eigenes Risiko zu verwenden. Nach jeder Änderung muss Siquando diese erst einmal einlesen und selbst anwenden.
+> **Hinweis:**
+Diese Anleitungen/Informationen erhebt keinen Anspruch auf Vollständigkeit und kann Fehler enthalten und die Benutzung erfolgt auf eigene Gefahr.
+Es wird keinerlei Haftung für Schäden und/oder Datenverluste übernommen.
+> Nach jeder Änderung muss Siquando diese erst einmal einlesen und selbst anwenden.
 > Dies kann erreicht werden wenn man im Menü auf Datei -> Webseiten-Eigenschaften die Häkchen bei Code optimieren deaktiviert/aktiviert.
 ***
 ### [1. jQuery Version 2.2.4 mit 4 Schwachstellen](wiki/1.-jQuery-Version-2.2.4-mit-4-Schwachstellen)
