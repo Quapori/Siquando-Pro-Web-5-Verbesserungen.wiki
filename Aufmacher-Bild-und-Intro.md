@@ -1,4 +1,5 @@
 ID: ngpluginTeaserpictureintro
 
 Fehler:
+
 Lösung:
